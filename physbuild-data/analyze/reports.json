@@ -1,0 +1,40 @@
+[
+  {
+    "assignment_id": "lab1",
+    "checks": [
+      {
+        "details": "ZIP-архив",
+        "name": "Артефакт читается",
+        "result": "passed"
+      },
+      {
+        "details": "файлов: 3",
+        "name": "Проект не пуст",
+        "result": "passed"
+      },
+      {
+        "details": "README найден",
+        "name": "README",
+        "result": "passed"
+      },
+      {
+        "details": "файлов с кодом: 1",
+        "name": "Исходный код",
+        "result": "passed"
+      },
+      {
+        "details": "найден файл сборки: CMakeLists.txt",
+        "name": "Сборка",
+        "result": "passed"
+      },
+      {
+        "details": "лишних файлов нет",
+        "name": "Чистота архива",
+        "result": "passed"
+      }
+    ],
+    "created_at": "2026-12-21 16:51:21",
+    "status": "PASSED",
+    "submission_id": "1"
+  }
+]
